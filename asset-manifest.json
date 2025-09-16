@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/GamingHub/static/css/main.7376954b.css",
+    "main.js": "/GamingHub/static/js/main.485066de.js",
+    "static/js/453.adbc6a58.chunk.js": "/GamingHub/static/js/453.adbc6a58.chunk.js",
+    "static/media/no-mans-sky-3840x2160-23783.jpg": "/GamingHub/static/media/no-mans-sky-3840x2160-23783.501f06914282e1f9635b.jpg",
+    "static/media/main.jpg": "/GamingHub/static/media/main.480f7d67bb7795fb113b.jpg",
+    "static/media/bootstrap-icons.woff?": "/GamingHub/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/GamingHub/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/GamingHub/index.html",
+    "main.7376954b.css.map": "/GamingHub/static/css/main.7376954b.css.map",
+    "main.485066de.js.map": "/GamingHub/static/js/main.485066de.js.map",
+    "453.adbc6a58.chunk.js.map": "/GamingHub/static/js/453.adbc6a58.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7376954b.css",
+    "static/js/main.485066de.js"
+  ]
+}
